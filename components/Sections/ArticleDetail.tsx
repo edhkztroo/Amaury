@@ -146,7 +146,7 @@ const ArticleDetail: React.FC<ArticleDetailProps> = ({ article, articles = [] })
                 </Reveal>
               )}
 
-              <Reveal delay={0.14} width="100%">
+              <div className="w-full">
                 <div className="max-w-3xl space-y-8">
                   {hasPortableTextContent ? (
                     <PortableText value={article.content as Array<Record<string, unknown>>} components={portableTextComponents} />
@@ -158,7 +158,7 @@ const ArticleDetail: React.FC<ArticleDetailProps> = ({ article, articles = [] })
                     ))
                   )}
                 </div>
-              </Reveal>
+              </div>
             </div>
 
             <Reveal delay={0.15} width="100%" className="hidden xl:block">
